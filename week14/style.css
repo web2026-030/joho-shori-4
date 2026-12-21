@@ -13,3 +13,26 @@ body {
   margin: 24px auto;
   padding: 0 24px;
 }
+.tabs {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  gap: 4px;
+  padding: 8px 24px 0;
+  background: #fff;
+  border-bottom: 2px solid #2b6cb0;
+}
+.tab {
+  padding: 10px 20px;
+  border-radius: 8px 8px 0 0;
+  background: #e2e8f0;
+  color: #333;
+  text-decoration: none;
+}
+.tab:hover { background: #cbd5e0; }
+.tab[aria-current="page"] {          /* 今いるページのタブ */
+  background: #2b6cb0;
+  color: #fff;
+  font-weight: bold;
+}
