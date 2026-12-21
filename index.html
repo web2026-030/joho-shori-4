@@ -1,40 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ネット初心者のためのネットリテラシー</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ネット初心者のためのネットリテラシー</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <h1>ネット初心者のためのネットリテラシー</h1>
+  <header class="site-header">
+    <a href="index.html" class="site-title">ネット初心者のためのネットリテラシー</a>
+  </header>
 
-    <h2>ネットリテラシーとは</h2>
-    <p>近年若年層も気軽にアクセスできるようになったインターネット。<br>
+  <nav class="tabs">
+    <a href="index.html" class="tab" aria-current="page">トップ</a>
+    <a href="kids.html" class="tab">未就学児・小学生と保護者</a>
+    <a href="teens.html" class="tab">中高生（青少年）</a>
+  </nav>
+
+  <main class="top">
+    <h2 class="lead">ネットリテラシーとは</h2>
+    <p class="lead">近年若年層も気軽にアクセスできるようになったインターネット。<br>
     様々な人との交流手段になっていく一方で、様々なトラブルにも遭遇しやすくなります。<br>
     今回はそんなインターネットのトラブルを未然に避けるために使う人の心構えとして、<br>
     インターネットをうまく利用するための能力であるネットリテラシーについて年齢別で話していきます。</p>
 
-    <h2>目次</h2>
 
-    <ul>
-        <li><a href="#neticket">誰にでも当てはまるネチケット</a></li>
-        <li><a href="week13/school.html">未就学児・小学生と保護者へのネットリテラシー</a></li>
-        <li><a href="week13/highschool.html">青少年のネットリテラシー</a></li>
-    </ul>
+    <div class="cards">
+      <a href="kids.html" class="card">
+        <img src="img/kids.png" alt="タブレットを見る親子のイラスト">
+        <h2>未就学児・小学生と保護者</h2>
+        <p>家庭のルール、フィルタリング、子どもとの約束など</p>
+      </a>
+      <a href="teens.html" class="card">
+        <img src="img/teens.jpg" alt="スマートフォンを使う中高生">
+        <h2>中高生（青少年）</h2>
+        <p>SNS、ネットいじめ、詐欺、著作権など</p>
+      </a>
+    </div>
+  </main>
 
-    <h2 id="#neticket">誰にでも当てはまるネチケット</h2>
-    <table>
-        <caption>ネチケット</caption>
+    <h2 id="neticket">誰にでも当てはまるネチケット</h2>
+    <table class="rule-table">
+    <caption>ネチケット（ネット上のマナー）</caption>
+    <thead>
         <tr>
-            <td>初めましての相手には敬語で話そう</td>
-            <td>ネットで出会う全ての人は最初は赤の他人。急にタメ口で話し始めたり、暴言を吐くと相手は不快に思ってしまうから気を付けよう</td>
+        <th scope="col">ルール</th>
+        <th scope="col">理由</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+        <th scope="row">初めましての相手には敬語で話そう</th>
+        <td>ネットで出会う全ての人は最初は赤の他人。急にタメ口で話し始めたり、暴言を吐くと相手は不快に思ってしまうから気を付けよう</td>
         </tr>
         <tr>
-            <td></td>
+        <th scope="row">送る前に一度読み返そう</th>
+        <td>文字だけだと表情や声のトーンが伝わらないから、冗談のつもりでもきつく受け取られることがあるよ</td>
         </tr>
+        <tr>
+        <th scope="row">自分や他人の個人情報を書かない</th>
+        <td>名前・住所・学校・電話番号は、一度出すと誰が見ているかわからない。友だちの情報も勝手に書かないようにしよう</td>
+        </tr>
+        <tr>
+        <th scope="row">他人の写真や動画を勝手にのせない</th>
+        <td>写っている人の許可なく投稿すると、トラブルや肖像権の問題になるよ</td>
+        </tr>
+        <tr>
+        <th scope="row">悪口や誹謗中傷を書かない</th>
+        <td>匿名でも書いた人は特定できる。言葉は相手を深く傷つけるし、法的な責任を問われることもあるよ</td>
+        </tr>
+        
+
+    </tbody>
     </table>
+    <h2>出典・素材</h2>
+
+    <h2>生成AIの利用</h2>
+    <p>Claudを用いて「ホームページ作成していて、年齢対象の人ごとにページを選んでそのページに飛ぶためのリンクを<br>
+      より分かりやすく表示したいので、htmlとcssでどのように書けばいいかコードを出力してください」と質問し、<br>
+      回答から自分のページに適した形に内容を書き直しました。</p>
 
 </body>
 </html>
